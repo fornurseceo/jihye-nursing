@@ -978,3 +978,6 @@ a.logo-tile:hover img { transform: scale(1.04); }
   .book-banner-cta { display: inline-flex; left: 12px; right: 12px; bottom: 10px; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .book-banner-link { transition: none; } .book-banner-link:hover { transform: none; } }
+
+/* 강사 수업 요일 */
+.bp-teacher-day { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; vertical-align: 1px; white-space: nowrap; }
