@@ -990,3 +990,4 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .bp-staff-tasks { margin-top: 8px; display: grid; gap: 3px; font-size: 13.5px; color: var(--ink-soft); }
 .bp-staff-tasks li { position: relative; padding-left: 10px; word-break: keep-all; }
 .bp-staff-tasks li::before { content: ""; position: absolute; left: 0; top: .6em; width: 4px; height: 4px; border-radius: 50%; background: var(--orange); }
+.bp-teacher-day--special { background: var(--orange); }
