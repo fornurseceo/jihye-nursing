@@ -991,3 +991,15 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .bp-staff-tasks li { position: relative; padding-left: 10px; word-break: keep-all; }
 .bp-staff-tasks li::before { content: ""; position: absolute; left: 0; top: .6em; width: 4px; height: 4px; border-radius: 50%; background: var(--orange); }
 .bp-teacher-day--special { background: var(--orange); }
+
+/* 지점 안내: 이용 방법 안내 (눈에 잘 띄게) */
+.branches-guide { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+.branches-guide li {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 16px 10px 10px; border-radius: 999px; background: #FFF3E3; border: 1px solid #FBD9A8;
+  font-size: 16px; color: var(--ink); word-break: keep-all;
+}
+.branches-guide b { color: var(--orange-text); font-weight: 800; }
+.branches-guide-ico { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--orange); }
+.branches-guide-ico svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) { .branches-guide li { font-size: 15px; border-radius: 14px; } }
