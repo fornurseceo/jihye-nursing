@@ -154,7 +154,7 @@ ol, ul { padding: 0; list-style: none; }
 .route { width: min(var(--max), 100%); margin: auto auto 0; padding: 64px 0 48px; }
 .route-stops {
   position: relative;
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(var(--stops, 5), 1fr);
 }
 .route-stops::before {             /* 노선 선 */
   content: ""; position: absolute; top: 15px; left: 10%; right: 10%; height: 4px;
@@ -1003,3 +1003,81 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .branches-guide-ico { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--orange); }
 .branches-guide-ico svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 560px) { .branches-guide li { font-size: 15px; border-radius: 14px; } }
+
+/* ---------- 1. 첫 화면: 원장단 8인 (2026-12 교체) ---------- */
+.hero--team { --stops: 6; background: #0E1A2E; padding-top: 40px; justify-content: flex-start; }
+.hero--team .route-stops::before { left: calc(50% / 6); right: calc(50% / 6); }
+.hero-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 0%, #1F3358 0%, transparent 70%),
+    linear-gradient(to bottom, #13223D 0%, #0E1A2E 55%, var(--dark) 100%); }
+.hero-glow { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; }
+.hero-glow.g1 { width: 46vw; height: 46vw; left: -18vw; top: -22vw; background: #FF6A00; opacity: .35; }
+.hero-glow.g2 { width: 40vw; height: 40vw; right: -16vw; top: 30%; background: #FF8A1F; opacity: .22; }
+.hero-arc { position: absolute; left: -10%; right: -10%; bottom: 23%; height: 38%;
+  border-top: 2px solid rgba(255,138,31,.55); border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  box-shadow: 0 -18px 50px -20px rgba(255,106,0,.55); }
+.hero--team .hero-inner { margin-top: 0; }
+.hero-brand { display: inline-flex; align-items: center; gap: 12px; font-size: clamp(24px, 2.6vw, 38px); font-weight: 900; letter-spacing: -0.03em; color: #fff; }
+.hero-brand img { width: clamp(40px, 3.6vw, 54px); height: auto; border-radius: 12px; }
+.hero--team .hero-eyebrow { display: flex; justify-content: center; margin-top: 14px; font-size: clamp(14px, 1.25vw, 18px); color: rgba(255,255,255,.88); }
+.hero--team .hero-eyebrow img { width: 28px; height: 28px; }
+.hero--team .hero-title { margin-top: 14px; font-size: clamp(32px, 4.6vw, 72px); text-shadow: 0 4px 24px rgba(0,0,0,.35); }
+.hero--team .hero-title em { color: #FF8A1F; background: linear-gradient(transparent 82%, rgba(255,106,0,.5) 82%); }
+.hero-pill { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 10px;
+  margin-top: 20px; padding: 10px 26px; border-radius: 999px; border: 2px solid #FF8A1F;
+  background: rgba(14,26,46,.6); font-size: clamp(15px, 1.5vw, 22px); font-weight: 800; color: #fff; }
+.hero-pill em { font-style: normal; color: #FFB25C; }
+.hero-pill .sep { color: #FF8A1F; }
+.hero-pill .nowrap { white-space: nowrap; }
+.hero-values { margin-top: 18px; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 0; }
+.hero-values li { display: inline-flex; align-items: center; gap: 8px; padding: 0 22px; font-size: clamp(14px, 1.2vw, 18px); font-weight: 700; color: rgba(255,255,255,.92); }
+.hero-values li + li { border-left: 1px solid rgba(255,138,31,.6); }
+.hero-values svg { width: 24px; height: 24px; fill: none; stroke: #FF8A1F; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+.team { position: relative; z-index: 1; display: flex; justify-content: center; align-items: flex-end;
+  width: min(1320px, 100%); margin: 22px auto 0; padding: 0 8px; }
+.team li { position: relative; flex: 0 1 13.4%; margin: 0 -1%; }
+.team li:nth-child(odd) { z-index: 2; }
+.team img { display: block; width: calc(100% * var(--s, 1)); margin: 0 auto; height: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,.45));
+  -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); }
+.team-tag { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 999px;
+  background: rgba(14,26,46,.82); border: 1px solid rgba(255,138,31,.7); color: #fff; font-size: clamp(11px, .95vw, 14px); font-weight: 700; }
+.team-tag b { padding: 2px 8px; border-radius: 999px; background: #FF6A00; font-weight: 800; }
+.hero--team .route { padding-top: 86px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-brand, .hero-pill, .hero-values { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .hero-pill { animation-delay: .25s; } .hero-values { animation-delay: .35s; }
+  .team li { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+  .team li:nth-child(1) { animation-delay: 0.38s; }
+  .team li:nth-child(2) { animation-delay: 0.46s; }
+  .team li:nth-child(3) { animation-delay: 0.54s; }
+  .team li:nth-child(4) { animation-delay: 0.62s; }
+  .team li:nth-child(5) { animation-delay: 0.70s; }
+  .team li:nth-child(6) { animation-delay: 0.78s; }
+  .team li:nth-child(7) { animation-delay: 0.86s; }
+  .team li:nth-child(8) { animation-delay: 0.94s; }
+  .route-stops li:nth-child(6) { animation-delay: 1.8s; }
+}
+@media (max-width: 900px) {
+  .team { flex-wrap: wrap; row-gap: 10px; }
+  .team li { flex: 0 0 25%; margin: 0; }
+  .team-tag { font-size: 11px; }
+}
+@media (max-width: 640px) {
+  .hero--team { padding-top: 28px; }
+  .hero-values li { padding: 0 10px; }
+  .hero-values svg { width: 18px; height: 18px; }
+  .hero-pill { padding: 8px 16px; }
+  .team-tag { gap: 4px; padding: 3px 6px 3px 3px; font-size: 10px; }
+  .team-tag b { padding: 1px 6px; }
+  .hero--team .route-stops small { font-size: 10px; }
+  .hero--team .route-stops b { font-size: 14px; }
+}
+@media (max-width: 1240px) { .team-role { display: none; } }
+@media (max-width: 900px) {
+  .team-tag { flex-direction: column; gap: 2px; padding: 3px 8px 4px; border-radius: 10px; }
+  .hero--team .route { padding-top: 72px; }
+}
+@media (max-width: 640px) { .hero-pill .sep { display: none; } .hero-pill { flex-direction: column; border-radius: 22px; } }

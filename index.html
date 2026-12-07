@@ -43,33 +43,46 @@
   <main id="top">
 
     <!-- ============ 1. 첫 화면 (배경 영상 + 흰 반투명 막) ============ -->
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero-media" aria-hidden="true">
-        <!-- 영상이 없을 때 보이는 사진 (천천히 확대됨) -->
-        <div class="hero-photo" style="background-image:url('assets/img/hero-poster.jpg')"></div>
-        <!-- 배경 영상: assets/video/hero.mp4 파일을 넣으면 자동으로 재생돼요 -->
-        <video class="hero-video" muted loop playsinline preload="metadata"
-               data-src="assets/video/hero.mp4" poster="assets/img/hero-poster.jpg"></video>
-        <div class="hero-veil"></div>
-      </div>
+    <section class="hero hero--team" aria-labelledby="heroTitle">
+      <!-- 배경: 진한 남색 + 주황 빛 (사진 없음) -->
+      <div class="hero-bg" aria-hidden="true"><span class="hero-glow g1"></span><span class="hero-glow g2"></span><span class="hero-arc"></span></div>
 
       <div class="hero-inner">
-        <!-- 첫 화면 3줄: 위 작은 줄 / 큰 제목 / 아래 작은 줄 -->
+        <p class="hero-brand"><img src="assets/img/logo.png" alt="" width="48" height="48"><span>지혜간호학원</span></p>
         <p class="hero-eyebrow">
           <img src="assets/img/moe-logo.png" alt="보건복지부" width="32" height="32">
           보건복지부 간호조무사 교육훈련기관 지정평가기관
         </p>
         <h1 class="hero-title" id="heroTitle">
-          저희는 전국 <em>최고의</em> 합격률로 <span class="nowrap">설명드립니다.</span>
+          간호를 가르치는 사람부터 <em class="nowrap">다릅니다.</em>
         </h1>
-        <p class="hero-lead"><span class="nowrap">전국 5개 지점 운영</span><span class="sep" aria-hidden="true">/</span><span class="nowrap">20년 강사 출신 강사진</span></p>      </div>
+        <p class="hero-pill">전국 6개 지점 운영<span class="sep" aria-hidden="true">·</span><span class="nowrap"><em>8인의</em> 전문 원장단 연합 시스템</span></p>
+        <ul class="hero-values">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2.5 2 9.5 2 12 0v-5M22 9v6"/></svg>지점별 전문성</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9" r="2.2"/><circle cx="19" cy="9" r="2.2"/><path d="M6.5 19a5.5 5.5 0 0 1 11 0M1.5 18a3.6 3.6 0 0 1 5-3.3M22.5 18a3.6 3.6 0 0 0-5-3.3"/></svg>원장단의 협력</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M9 20v-9M14 20v-6M19 20V8M3 10l6-5 4 3 7-6M15 2h5v5"/></svg>체계적인 합격 관리</li>
+        </ul>
+      </div>
+
+      <!-- 원장단 8인 (사진: assets/img/directors/) -->
+      <ul class="team" aria-label="지점별 원장단 8인">
+          <li><img src="assets/img/directors/suyu-mo.webp" alt="수유점 모형중 대표원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>수유</b><span>모형중<span class="team-role"> 대표원장</span></span></span></li>
+          <li><img src="assets/img/directors/mia-park.webp" alt="미아점 박지혜 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>미아</b><span>박지혜<span class="team-role"> 원장</span></span></span></li>
+          <li><img src="assets/img/directors/cheong-kim.webp" alt="청량리점 김도균 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>청량리</b><span>김도균<span class="team-role"> 원장</span></span></span></li>
+          <li style="--s:.88"><img src="assets/img/directors/cheong-shin.webp" alt="청량리점 신혜원 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>청량리</b><span>신혜원<span class="team-role"> 원장</span></span></span></li>
+          <li><img src="assets/img/directors/hoegi-lee.webp" alt="회기점 이경은 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>회기</b><span>이경은<span class="team-role"> 원장</span></span></span></li>
+          <li><img src="assets/img/directors/hoegi-shim.webp" alt="회기점 심태혁 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>회기</b><span>심태혁<span class="team-role"> 원장</span></span></span></li>
+          <li><img src="assets/img/directors/songnae-han.webp" alt="송내점 한미영 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>송내</b><span>한미영<span class="team-role"> 원장</span></span></span></li>
+          <li style="--s:1.04"><img src="assets/img/directors/busan-han.webp" alt="부산점 한동수 원장" width="430" height="560" loading="eager" decoding="async"><span class="team-tag"><b>부산</b><span>한동수<span class="team-role"> 원장</span></span></span></li>
+      </ul>
 
       <!-- 지점 노선도: 점을 누르면 지점 안내로 이동 -->
-      <div class="route" aria-label="전국 5개 지점">
+      <div class="route" aria-label="전국 6개 지점">
         <ol class="route-stops">
           <li><a href="#branch-suyu"><span class="dot l4" role="img" aria-label="4호선">4</span><b>수유</b><small>서울 강북구</small></a></li>
           <li><a href="#branch-mia"><span class="dot l4" role="img" aria-label="4호선">4</span><b>미아</b><small>4호선 인근</small></a></li>
           <li><a href="#branch-cheongnyangni"><span class="dot l1" role="img" aria-label="1호선">1</span><b>청량리</b><small>KTX·GTX 인근</small></a></li>
+          <li><a href="#branches"><span class="dot l1" role="img" aria-label="1호선">1</span><b>회기</b><small>1호선·경의중앙선</small></a></li>
           <li><a href="#branch-songnae"><span class="dot l1" role="img" aria-label="1호선">1</span><b>송내</b><small>1호선 인근</small></a></li>
           <li><a href="#branch-busan"><span class="dot lb1" role="img" aria-label="부산 1호선">1</span><b>부산</b><small>사하구</small></a></li>
         </ol>
