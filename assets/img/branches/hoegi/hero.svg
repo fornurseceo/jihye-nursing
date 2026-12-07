@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <!-- 회기점 임시 첫 화면 그림 (실제 사진 준비 전) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13223D"/><stop offset=".6" stop-color="#0E1A2E"/><stop offset="1" stop-color="#1B1410"/></linearGradient>
+    <radialGradient id="glow" cx=".82" cy=".25" r=".55"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".55"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx=".1" cy=".95" r=".5"><stop offset="0" stop-color="#2F5FA8" stop-opacity=".5"/><stop offset="1" stop-color="#2F5FA8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <rect width="1920" height="1080" fill="url(#glow2)"/>
+  <!-- 건물 실루엣 -->
+  <g fill="#fff" fill-opacity=".06">
+    <rect x="1080" y="520" width="150" height="560"/><rect x="1250" y="380" width="210" height="700"/>
+    <rect x="1480" y="460" width="170" height="620"/><rect x="1670" y="300" width="250" height="780"/>
+  </g>
+  <g fill="#FFB25C" fill-opacity=".35">
+    <rect x="1280" y="420" width="26" height="18"/><rect x="1330" y="420" width="26" height="18"/><rect x="1380" y="460" width="26" height="18"/>
+    <rect x="1700" y="350" width="30" height="20"/><rect x="1760" y="400" width="30" height="20"/><rect x="1820" y="350" width="30" height="20"/>
+    <rect x="1510" y="520" width="24" height="16"/><rect x="1110" y="580" width="24" height="16"/>
+  </g>
+  <!-- 노선 곡선 -->
+  <path d="M-40 860 C 480 760 900 980 1960 700" fill="none" stroke="#FF8A1F" stroke-width="4" stroke-opacity=".7"/>
+  <path d="M-40 900 C 520 800 940 1020 1960 740" fill="none" stroke="#0052A4" stroke-width="4" stroke-opacity=".7"/>
+  <circle cx="1240" cy="845" r="16" fill="#0E1A2E" stroke="#fff" stroke-width="5"/>
+  <!-- 큰 글자 -->
+  <text x="1880" y="250" text-anchor="end" font-family="sans-serif" font-weight="900" font-size="210" fill="#fff" fill-opacity=".07" letter-spacing="-6">OPEN</text>
+  <text x="1880" y="420" text-anchor="end" font-family="sans-serif" font-weight="900" font-size="170" fill="#FF8A1F" fill-opacity=".18" letter-spacing="-4">2027.03</text>
+  <!-- 간호 십자 -->
+  <g transform="translate(1600 640)" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="10" stroke-linecap="round"><path d="M0-60V60M-60 0H60"/></g>
+</svg>

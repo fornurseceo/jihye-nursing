@@ -1081,3 +1081,13 @@ a.logo-tile:hover img { transform: scale(1.04); }
   .hero--team .route { padding-top: 72px; }
 }
 @media (max-width: 640px) { .hero-pill .sep { display: none; } .hero-pill { flex-direction: column; border-radius: 22px; } }
+
+/* 회기점(오픈 준비): 사진·후기 준비 중 표시 */
+.bp-gallery-empty { aspect-ratio: 4 / 3; border-radius: 12px; border: 2px dashed var(--line); background: var(--mist);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; }
+.bp-gallery-empty svg { width: 56px; height: 56px; fill: none; stroke: var(--ink-soft); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.bp-gallery-empty b { display: block; font-size: 18px; font-weight: 800; color: var(--ink); }
+.bp-gallery-empty span { font-size: 14px; color: var(--ink-soft); }
+.bp-coming { margin-top: 28px; padding: 40px 24px; border-radius: 12px; border: 1px solid var(--line); background: var(--mist); text-align: center; color: var(--ink-soft); line-height: 1.7; }
+.bp-coming b { color: var(--ink); }
+.bp-coming-badge { display: inline-block; margin-bottom: 12px; padding: 4px 14px; border-radius: 999px; background: var(--orange); color: #fff; font-size: 14px; font-weight: 800; }
