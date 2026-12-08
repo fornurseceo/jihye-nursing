@@ -1037,7 +1037,7 @@ a.logo-tile:hover img { transform: scale(1.04); }
 
 .team { position: relative; z-index: 1; display: flex; justify-content: center; align-items: flex-end;
   width: min(1320px, 100%); margin: 22px auto 0; padding: 0 8px; }
-.team li { position: relative; flex: 0 1 15%; margin: 0 -1.7%; }
+.team li { position: relative; flex: 0 1 16.6%; margin: 0 -1.6%; }
 .team li:nth-child(odd) { z-index: 2; }
 .team img { display: block; width: calc(100% * var(--s, 1)); margin: 0 auto; height: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,.45));
   -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); }
