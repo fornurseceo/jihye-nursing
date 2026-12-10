@@ -1118,3 +1118,4 @@ a.logo-tile:hover img { transform: scale(1.04); }
 /* 셋째: 강조 문장 */
 .exam-cbt-callout { display: block; margin-top: 0; padding: 14px 20px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.35; letter-spacing: -0.02em; }
 .exam-cbt-callout em { font-style: normal; color: #fff; background: var(--orange); padding: 0 8px; border-radius: 6px; }
+.branches-head .step-badge, .practice-head .step-badge, .exam-copy .step-badge { color: #fff; margin-top: 0; font-size: 14px; }
