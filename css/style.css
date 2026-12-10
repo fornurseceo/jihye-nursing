@@ -1119,3 +1119,34 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .exam-cbt-callout { display: block; margin-top: 0; padding: 14px 20px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.35; letter-spacing: -0.02em; }
 .exam-cbt-callout em { font-style: normal; color: #fff; background: var(--orange); padding: 0 8px; border-radius: 6px; }
 .branches-head .step-badge, .practice-head .step-badge, .exam-copy .step-badge { color: #fff; margin-top: 0; font-size: 14px; }
+
+/* ---------- 4-3. 학원 소개 영상 ---------- */
+.intro-video { padding: 88px 16px; background: var(--mist); }
+.intro-video-inner { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: center; }
+.video-lite { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: pointer;
+  background: #000; box-shadow: 0 20px 44px rgba(28,43,58,.22); }
+.video-lite img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease, opacity .3s; opacity: .9; }
+.video-lite:hover img { transform: scale(1.03); opacity: 1; }
+.video-lite-play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--orange); box-shadow: 0 0 0 10px rgba(242,135,5,.25); transition: transform .2s; }
+.video-lite-play svg { width: 34px; height: 34px; fill: #fff; margin-left: 4px; }
+.video-lite:hover .video-lite-play { transform: scale(1.08); }
+.video-lite-label { position: absolute; left: 14px; bottom: 14px; padding: 6px 12px; border-radius: 999px; background: rgba(14,26,46,.8); color: #fff; font-size: 13px; font-weight: 700; }
+.intro-video-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 16px; box-shadow: 0 20px 44px rgba(28,43,58,.22); }
+.intro-video-copy h2 { margin-top: 6px; font-size: clamp(28px, 3.2vw, 42px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+.intro-video-copy h2 em { font-style: normal; color: var(--orange-text); }
+.intro-video-desc { margin-top: 12px; color: var(--ink-soft); }
+.intro-video-steps { margin-top: 22px; display: grid; gap: 10px; counter-reset: none; }
+.intro-video-steps li { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; background: #fff; border: 1px solid var(--line); }
+.intro-video-steps b { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-size: 14px; font-weight: 900; }
+.intro-video-steps li:nth-child(3) b { background: var(--orange); }
+.intro-video-steps strong { display: block; font-size: 16px; font-weight: 800; color: var(--ink); }
+.intro-video-steps span { font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+.intro-video-yt { margin-top: 18px; display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.intro-video-yt svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 900px) {
+  .intro-video { padding: 64px 16px; }
+  .intro-video-inner { grid-template-columns: 1fr; gap: 28px; }
+  .intro-video-copy { order: -1; }
+  .video-lite-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+}

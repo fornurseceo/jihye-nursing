@@ -323,3 +323,15 @@
     track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n; }, { passive: true });
   });
 })();
+
+  // 학원 소개 영상: 썸네일을 누르면 그 자리에서 유튜브 재생 (처음엔 그림만 불러와 페이지가 가벼움)
+  document.querySelectorAll('.video-lite').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + btn.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = btn.getAttribute('aria-label') || '영상';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      btn.replaceWith(f);
+    });
+  });
