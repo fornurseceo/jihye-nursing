@@ -1161,3 +1161,16 @@ a.logo-tile:hover img { transform: scale(1.04); }
   .intro-video-steps { order: 5; }
   .intro-video-yt { order: 6; justify-self: start; }
 }
+
+/* ---------- 여섯째: 구인구직 사이트 5곳 (밝은 바탕) ---------- */
+.jobs { background: #FFF6EA; color: var(--ink); }
+.jobs .sites-head h2 { color: var(--ink); }
+.jobs .sites-desc { color: var(--ink-soft); }
+.jobs .step-badge { background: var(--ink); color: #fff; }
+.jobs .step-badge span { color: #FFB25C; }
+.jobs .step-ord { color: var(--orange-text); }
+.jobs-list { grid-template-columns: repeat(5, 1fr); }
+.jobs .site-card { box-shadow: 0 8px 22px rgba(28,43,58,.1); }
+@media (max-width: 1100px) { .jobs-list { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .jobs-list { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .jobs-list { grid-template-columns: 1fr; } }
