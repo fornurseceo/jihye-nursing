@@ -473,7 +473,7 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .section-label { font-size: 15px; font-weight: 700; color: var(--orange-text); }
 
 /* ---------- 5. 국비지원 안내 (내일배움카드) ---------- */
-.support { padding: 80px 16px 88px; background: var(--mist); }
+.support { padding: 80px 16px 88px; background: #fff; }
 .support-inner {
   max-width: var(--max); margin: 0 auto;
   display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
