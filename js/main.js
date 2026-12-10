@@ -169,7 +169,7 @@
     var i = 0;
     grid.querySelectorAll('li').forEach(function (li) {
       if (!li.offsetParent) return;      // 숨어 있는 칸(전체 보기 전)은 건너뜀
-      li.style.setProperty('--d', ((Math.floor(i / cols) + i % cols) * STEP).toFixed(2) + 's');
+      li.style.setProperty('--d', Math.min((Math.floor(i / cols) + i % cols) * STEP, 1.2).toFixed(2) + 's');   // 칸이 많아도 1.2초 안에 다 나타남
       i++;
     });
     grid.classList.remove('is-playing');
