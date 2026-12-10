@@ -1102,5 +1102,19 @@ a.logo-tile:hover img { transform: scale(1.04); }
 .exam-cbt-callout { margin-top: 10px; display: inline-block; padding: 8px 16px; border-radius: 10px; background: #FFF3E3; border-left: 4px solid var(--orange);
   font-size: clamp(16px, 1.5vw, 20px); font-weight: 800; color: var(--ink); }
 /* 찰떡 시리즈 위 제목 */
-.book-banner-title { max-width: 1040px; margin: 0 auto 20px; font-size: clamp(26px, 3vw, 40px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; color: var(--ink); }
+.book-banner-title { margin: 10px 0 20px; font-size: clamp(26px, 3vw, 40px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; color: var(--ink); }
 .book-banner-title em { font-style: normal; color: var(--orange-text); }
+
+/* 상담 핵심 포인트 5가지 (첫째~다섯째) */
+.step-badge { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; padding: 5px 14px 5px 5px; border-radius: 999px;
+  background: var(--ink); color: #fff; font-size: 14px; font-weight: 700; }
+.step-badge b { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--orange); font-size: 15px; font-weight: 900; }
+.step-badge span { color: #FFB25C; font-weight: 800; }
+.sites .step-badge { background: #fff; color: var(--ink); }
+.sites .step-badge span { color: var(--orange-text); }
+.step-ord { color: var(--orange-text); }
+.sites .step-ord { color: #FF8A1F; }
+.book-banner-head { max-width: 1040px; margin: 0 auto; }
+/* 셋째: 강조 문장 */
+.exam-cbt-callout { display: block; margin-top: 0; padding: 14px 20px; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.35; letter-spacing: -0.02em; }
+.exam-cbt-callout em { font-style: normal; color: #fff; background: var(--orange); padding: 0 8px; border-radius: 6px; }
