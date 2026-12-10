@@ -1150,3 +1150,14 @@ a.logo-tile:hover img { transform: scale(1.04); }
   .intro-video-copy { order: -1; }
   .video-lite-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
 }
+/* 휴대폰: 제목 → 영상 → 4단계 순서 */
+@media (max-width: 900px) {
+  .intro-video-inner { gap: 0; }
+  .intro-video-copy { display: contents; }
+  .intro-video-copy .section-label { order: 1; }
+  .intro-video-copy h2 { order: 2; }
+  .intro-video-desc { order: 3; margin-bottom: 18px; }
+  .intro-video-player { order: 4; }
+  .intro-video-steps { order: 5; }
+  .intro-video-yt { order: 6; justify-self: start; }
+}
