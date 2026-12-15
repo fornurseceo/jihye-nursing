@@ -1201,3 +1201,34 @@ a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
 .cert-note { margin-top: 10px; font-size: 13px; color: var(--ink-soft); text-align: center; }
 .intro-video-steps .cert-peek b { flex: none; width: auto; height: auto; border-radius: 0; background: none; display: block; place-items: initial; font-size: 14.5px; font-weight: 800; color: var(--orange-text); }
 .intro-video-steps .cert-peek > span { display: block; }
+
+/* 영상 칸 균형 다시 맞춤: 왼쪽(안내+영상) · 오른쪽(제목+4단계) */
+.intro-video-inner { grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: stretch; }
+.intro-video-player { display: flex; flex-direction: column; justify-content: center; }
+.intro-video-head { margin-bottom: 18px; }
+.intro-video-head .intro-video-desc { margin-top: 8px; font-size: 17px; color: var(--ink-soft); }
+.intro-video-copy { display: flex; flex-direction: column; justify-content: center; }
+.intro-video-copy h2 { margin-top: 0; }
+.intro-video-steps { margin-top: 18px; }
+@media (max-width: 900px) {
+  .intro-video-copy { display: contents; }
+  .intro-video-player { order: 1; }
+  .intro-video-copy h2 { order: 2; margin-top: 28px; }
+  .intro-video-steps { order: 5; }
+  .intro-video-yt { order: 6; }
+}
+.intro-video-inner { grid-template-columns: 1.3fr 1fr; gap: 44px; align-items: start; }
+.intro-video-player, .intro-video-copy { justify-content: flex-start; }
+.intro-video-head .section-label { font-size: 15px; }
+.intro-video-head .intro-video-desc { font-size: 18px; font-weight: 600; color: var(--ink); line-height: 1.6; }
+.intro-video-player .intro-video-yt { align-self: flex-start; margin-top: 16px; }
+.intro-video-copy h2 { font-size: clamp(28px, 2.8vw, 38px); }
+.intro-video-steps { gap: 8px; }
+.intro-video-steps li { padding: 10px 14px; }
+@media (max-width: 900px) { .intro-video-player .intro-video-yt { margin-top: 12px; } }
+@media (max-width: 900px) {
+  .intro-video-inner { grid-template-columns: 1fr; gap: 0; }
+  .intro-video-player { display: flex; }
+  .intro-video-copy h2 { margin-top: 32px; font-size: 28px; }
+  .intro-video-head .intro-video-desc { font-size: 16px; }
+}
