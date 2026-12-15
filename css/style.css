@@ -1188,3 +1188,16 @@ a.logo-tile--text { text-decoration: none; }
 a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
 .intro-video-must { display: block; margin-top: 6px; padding: 4px 10px; border-radius: 6px; background: #FFF3E3; border-left: 3px solid var(--orange); font-style: normal; font-size: 13.5px; font-weight: 800; color: var(--orange-text); }
 .intro-video-where { margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; vertical-align: 2px; white-space: nowrap; }
+
+/* 4. 자격증 취득: 견본 미리보기 */
+.cert-peek { margin-top: 10px; display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 12px 8px 8px; border: 1px dashed var(--orange); border-radius: 10px; background: #FFF9F1; cursor: pointer; text-align: left; font: inherit; transition: background .2s; }
+.cert-peek:hover { background: #FFEFD9; }
+.cert-peek img { flex: none; width: 56px; height: auto; border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+.cert-peek span { font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
+.cert-peek b { display: block; font-size: 14.5px; font-weight: 800; color: var(--orange-text); }
+.cert-peek b::after { content: " ›"; }
+.cert-dialog { width: min(560px, calc(100% - 32px)); }
+.cert-dialog .exam-dialog-body img { display: block; margin: 0 auto; border: 1px solid var(--line); }
+.cert-note { margin-top: 10px; font-size: 13px; color: var(--ink-soft); text-align: center; }
+.intro-video-steps .cert-peek b { flex: none; width: auto; height: auto; border-radius: 0; background: none; display: block; place-items: initial; font-size: 14.5px; font-weight: 800; color: var(--orange-text); }
+.intro-video-steps .cert-peek > span { display: block; }
