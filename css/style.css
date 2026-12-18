@@ -1285,7 +1285,7 @@ a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
 .gal-more { padding: 12px 28px; font: inherit; font-weight: 700; border: 1px solid #cfd3da; border-radius: 999px; background: #fff; cursor: pointer; }
 .gal-more:hover { border-color: var(--orange-text); color: var(--orange-text); }
 .gal-dialog { width: min(960px, calc(100% - 32px)); }
-.gal-dlg-img { border-radius: 10px; }
+.gal-dlg-img { border-radius: 10px; max-height: 70svh; object-fit: contain; }
 .gal-dlg-date { margin-top: 12px; font-size: 14px; color: #8a8f98; }
 .gal-dlg-desc { margin-top: 6px; font-size: 16px; line-height: 1.7; }
 @media (max-width: 1024px) { .gal-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
