@@ -1255,3 +1255,11 @@ a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
   box-shadow: 0 4px 14px rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.25); }
 .bp-gallery-label::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--orange); vertical-align: 2px; }
 @media (max-width: 640px) { .bp-gallery-label { top: 10px; padding: 5px 13px; font-size: 13px; } }
+
+/* 시험 당일 유의사항 버튼 */
+.exam-btn--warn { border: 1px solid #F4B4B4; background: #FFF3F3; color: #C62828; font-weight: 800; cursor: pointer; }
+.exam-btn--warn:hover { background: #C62828; border-color: #C62828; color: #fff; }
+#rulesDialog { width: min(760px, calc(100% - 32px)); }
+#rulesDialog .exam-dialog-body img { display: block; width: 100%; height: auto; }
+@media (min-width: 901px) { .exam-actions { flex-wrap: nowrap; gap: 8px; } .exam-actions .exam-btn { padding-left: 18px; padding-right: 18px; white-space: nowrap; } }
+.exam-btn--warn span { margin-right: 4px; }

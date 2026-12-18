@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/img/logo.png">
   <!-- 글꼴: SUIT (무료 한글 글꼴) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
-  <link rel="stylesheet" href="css/style.css?v=2026121701">
+  <link rel="stylesheet" href="css/style.css?v=2026121802">
 </head>
 <body>
 
@@ -498,6 +498,7 @@
           <div class="exam-actions">
             <button class="exam-btn exam-btn--solid" type="button" data-dialog-open="examDialog">시험일정 바로보기</button>
             <a class="exam-btn exam-btn--line" href="https://www.kuksiwon.or.kr/ss/center/centerList.do?seq=8" target="_blank" rel="noopener">시험장소 바로가기</a>
+            <button class="exam-btn exam-btn--warn" type="button" data-dialog-open="rulesDialog"><span aria-hidden="true">⚠</span> 시험 당일 유의사항</button>
           </div>
         </div>
 
@@ -538,6 +539,16 @@
           <img src="assets/img/exam-schedule-2027.jpg" alt="간호조무사 국가시험 일정(2027년): 상반기 응시원서 접수 2027.1.11~1.28, 시험 3.12~3.20, 합격자 발표 3.24 10:00 / 하반기 접수 7.20~8.6, 시험 9.18~9.27, 합격자 발표 9.30 10:00. 시험장소별 접수 시작일 안내 포함" loading="lazy" width="1536" height="1024">
         </div>
       </dialog>
+      <dialog class="exam-dialog" id="rulesDialog" aria-labelledby="rulesDialogTitle">
+        <div class="exam-dialog-head">
+          <h3 id="rulesDialogTitle">시험 당일 유의사항 · 부정행위 예방 관리 강화</h3>
+          <button type="button" data-dialog-close aria-label="닫기">닫기</button>
+        </div>
+        <div class="exam-dialog-body">
+          <img src="assets/img/exam-rules-2027.jpg" alt="신종 부정행위 예방을 위한 보건의료인국가시험 관리 강화 안내(한국보건의료인국가시험원): 복장(장신구 착용 금지, 가리개 착용), 실물 신분증 지참, 휴대전화·스마트워치 등 전자·통신기기는 전원을 끄고 1교시 전 제출, 개인 필기구 반입 불가, 가방·소지품은 시험실 밖 보관, 위반 시 부정행위 처리" loading="lazy" width="1054" height="1492">
+        </div>
+      </dialog>
+
 
       <!-- 과목별 세부 출제 영역 팝업 (내용 고칠 때: 아래 표의 글자만 바꾸면 돼요) -->
       <dialog class="exam-dialog subj-dialog" id="subjDialog1" aria-labelledby="subjTitle1">
@@ -1082,6 +1093,6 @@
     <img class="owl-bird" src="assets/img/owl-bird.png" alt="" width="240" height="240">
   </div>
 
-  <script src="js/main.js?v=2026121701"></script>
+  <script src="js/main.js?v=2026121802"></script>
 </body>
 </html>
