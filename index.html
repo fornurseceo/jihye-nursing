@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/img/logo.png">
   <!-- 글꼴: SUIT (무료 한글 글꼴) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
-  <link rel="stylesheet" href="css/style.css?v=2026121802">
+  <link rel="stylesheet" href="css/style.css?v=2026121803">
 </head>
 <body>
 
@@ -918,6 +918,79 @@
     </section>
     <!-- (practice-end) -->
 
+    <!-- ============ 학원 이모저모 (갤러리) ============
+         사진 추가 방법:
+         1) 사진을 assets/img/gallery/ 폴더에 넣기 (가로:세로 = 4:3 권장, 예: g-2027-01.jpg)
+         2) 아래 <li> ... </li> 한 덩어리를 복사해서 맨 위에 붙여넣기 (최신 사진이 앞에 오도록)
+         3) data-img / src(사진 파일), data-title·제목, data-date·날짜, data-desc·활동 내용, 태그(gal-tag)를 바꾸기
+         처음에는 4장만 보이고, 5장 이상이면 '더 보기' 버튼이 자동으로 생깁니다. -->
+    <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="gallery-head">
+        <p class="section-label">학원 이모저모</p>
+        <h2 id="galleryTitle">지혜간호학원 활동 갤러리</h2>
+        <p>특강·실습·협약 병원·지점 소식 등 지혜간호학원의 생생한 현장을 전해 드립니다.</p>
+      </div>
+      <ul class="gal-list" data-gallery-list>
+        <li>
+          <button type="button" class="gal-card" data-gallery-open data-img="assets/img/gallery/g-2026-01.jpg" data-title="문제성 발관리 임상매뉴얼 특강" data-date="2026.11" data-desc="발톱 곡률 측정 방법과 관리 차트 작성법을 사례 중심으로 함께 배웠습니다.">
+            <span class="gal-thumb"><img src="assets/img/gallery/g-2026-01.jpg" alt="문제성 발관리 임상매뉴얼 특강" loading="lazy" width="1200" height="900"></span>
+            <span class="gal-info">
+              <span class="gal-tag">특강</span>
+              <strong class="gal-title">문제성 발관리 임상매뉴얼 특강</strong>
+              <time class="gal-date">2026.11</time>
+              <span class="gal-desc">발톱 곡률 측정 방법과 관리 차트 작성법을 사례 중심으로 함께 배웠습니다.</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gal-card" data-gallery-open data-img="assets/img/gallery/g-2026-02.jpg" data-title="문제성 발관리 2강 · 발모형 실습" data-date="2026.11" data-desc="발모형을 활용해 스케일링과 교정 와이어의 원리를 직접 익히는 실습 강의를 진행했습니다.">
+            <span class="gal-thumb"><img src="assets/img/gallery/g-2026-02.jpg" alt="문제성 발관리 2강 · 발모형 실습" loading="lazy" width="1200" height="900"></span>
+            <span class="gal-info">
+              <span class="gal-tag">특강</span>
+              <strong class="gal-title">문제성 발관리 2강 · 발모형 실습</strong>
+              <time class="gal-date">2026.11</time>
+              <span class="gal-desc">발모형을 활용해 스케일링과 교정 와이어의 원리를 직접 익히는 실습 강의를 진행했습니다.</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gal-card" data-gallery-open data-img="assets/img/gallery/g-2026-03.jpg" data-title="전문가 과정 출강" data-date="2026.11" data-desc="외부 교육기관에서 발관리 전문가 과정 수강생을 대상으로 강의를 진행했습니다.">
+            <span class="gal-thumb"><img src="assets/img/gallery/g-2026-03.jpg" alt="전문가 과정 출강" loading="lazy" width="1200" height="900"></span>
+            <span class="gal-info">
+              <span class="gal-tag">외부 강의</span>
+              <strong class="gal-title">전문가 과정 출강</strong>
+              <time class="gal-date">2026.11</time>
+              <span class="gal-desc">외부 교육기관에서 발관리 전문가 과정 수강생을 대상으로 강의를 진행했습니다.</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gal-card" data-gallery-open data-img="assets/img/gallery/g-2026-04.jpg" data-title="한국반영구화장학회 제9회 추계학술대회" data-date="2026.11.28" data-desc="2026 한국반영구화장학회 추계학술대회 시상식에 참여해 뜻깊은 자리를 함께했습니다.">
+            <span class="gal-thumb"><img src="assets/img/gallery/g-2026-04.jpg" alt="한국반영구화장학회 제9회 추계학술대회" loading="lazy" width="1200" height="900"></span>
+            <span class="gal-info">
+              <span class="gal-tag">학술 활동</span>
+              <strong class="gal-title">한국반영구화장학회 제9회 추계학술대회</strong>
+              <time class="gal-date">2026.11.28</time>
+              <span class="gal-desc">2026 한국반영구화장학회 추계학술대회 시상식에 참여해 뜻깊은 자리를 함께했습니다.</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+      <div class="gal-more-wrap"><button type="button" class="gal-more" data-gallery-more hidden>사진 더 보기</button></div>
+    </section>
+
+    <dialog class="exam-dialog gal-dialog" id="galDialog" aria-labelledby="galDlgTitle">
+      <div class="exam-dialog-head">
+        <h3 id="galDlgTitle">사진 보기</h3>
+        <button type="button" data-dialog-close aria-label="닫기">닫기</button>
+      </div>
+      <div class="exam-dialog-body">
+        <img class="gal-dlg-img" src="" alt="">
+        <p class="gal-dlg-date"></p>
+        <p class="gal-dlg-desc"></p>
+      </div>
+    </dialog>
+
     <!-- ============ 9. 합격 후기 ============
          후기 추가: <li class="review"> 한 덩어리 복사해서 글·이름·지점만 바꾸기.
          후기 문장은 수강생 말투 그대로 둠. -->
@@ -1093,6 +1166,6 @@
     <img class="owl-bird" src="assets/img/owl-bird.png" alt="" width="240" height="240">
   </div>
 
-  <script src="js/main.js?v=2026121802"></script>
+  <script src="js/main.js?v=2026121803"></script>
 </body>
 </html>

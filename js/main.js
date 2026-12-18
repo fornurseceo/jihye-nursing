@@ -160,6 +160,37 @@
     });
   });
 
+  // 7-1) 학원 이모저모 갤러리: 사진 누르면 크게 보기 + 4장 넘으면 '더 보기'
+  var galDlg = document.getElementById('galDialog');
+  document.querySelectorAll('[data-gallery-open]').forEach(function (card) {
+    card.addEventListener('click', function () {
+      if (!galDlg || !galDlg.showModal) return;
+      var img = galDlg.querySelector('.gal-dlg-img');
+      img.src = card.getAttribute('data-img');
+      img.alt = card.getAttribute('data-title');
+      galDlg.querySelector('h3').textContent = card.getAttribute('data-title');
+      galDlg.querySelector('.gal-dlg-date').textContent = card.getAttribute('data-date');
+      galDlg.querySelector('.gal-dlg-desc').textContent = card.getAttribute('data-desc');
+      galDlg.showModal();
+    });
+  });
+  if (galDlg) galDlg.addEventListener('click', function (e) {
+    if (e.target === galDlg || e.target.closest('[data-dialog-close]')) galDlg.close();
+  });
+  var galList = document.querySelector('[data-gallery-list]');
+  var galMore = document.querySelector('[data-gallery-more]');
+  if (galList && galMore) {
+    var galItems = galList.querySelectorAll('li');
+    var GAL_STEP = 4;                     // 처음/더보기마다 보여줄 사진 수
+    var shown = GAL_STEP;
+    var galUpdate = function () {
+      galItems.forEach(function (li, i) { li.classList.toggle('is-hidden', i >= shown); });
+      galMore.hidden = shown >= galItems.length;
+    };
+    galMore.addEventListener('click', function () { shown += GAL_STEP; galUpdate(); });
+    galUpdate();
+  }
+
   // 8) 실습 협력 의료기관: 병원급/의원급 탭 + '전체 보기'
   // 로고 벽 '따다닥' 효과: 왼쪽 위 칸부터 대각선 방향으로 차례차례 나타남
   var STEP = 0.16;                       // 대각선 한 칸마다 늦어지는 시간(초). 클수록 천천히 퍼짐

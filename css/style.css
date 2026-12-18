@@ -1263,3 +1263,36 @@ a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
 #rulesDialog .exam-dialog-body img { display: block; width: 100%; height: auto; }
 @media (min-width: 901px) { .exam-actions { flex-wrap: nowrap; gap: 8px; } .exam-actions .exam-btn { padding-left: 18px; padding-right: 18px; white-space: nowrap; } }
 .exam-btn--warn span { margin-right: 4px; }
+
+/* ===== 학원 이모저모 (활동 갤러리) ===== */
+.gallery { padding: 104px 16px 96px; background: #f7f8fa; }
+.gallery-head, .gal-list, .gal-more-wrap { max-width: var(--max); margin-left: auto; margin-right: auto; }
+.gallery-head h2 { margin-top: 6px; font-size: clamp(30px, 3.4vw, 44px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+.gallery-head p:last-child { margin-top: 10px; color: var(--ink-soft); }
+.gal-list { list-style: none; padding: 0; margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.gal-list li.is-hidden { display: none; }
+.gal-card { display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; text-align: left; font: inherit; color: inherit; background: #fff; border: 1px solid #e6e8ec; border-radius: 16px; overflow: hidden; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.gal-card:hover, .gal-card:focus-visible { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.1); }
+.gal-thumb { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #eee; }
+.gal-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+.gal-card:hover .gal-thumb img { transform: scale(1.05); }
+.gal-info { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 20px; }
+.gal-tag { align-self: flex-start; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--orange-text); background: #fff1e6; }
+.gal-title { font-size: 17px; font-weight: 800; line-height: 1.4; letter-spacing: -0.02em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gal-date { font-size: 13px; color: #8a8f98; }
+.gal-desc { font-size: 14px; line-height: 1.6; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gal-more-wrap { text-align: center; margin-top: 32px; }
+.gal-more { padding: 12px 28px; font: inherit; font-weight: 700; border: 1px solid #cfd3da; border-radius: 999px; background: #fff; cursor: pointer; }
+.gal-more:hover { border-color: var(--orange-text); color: var(--orange-text); }
+.gal-dialog { width: min(960px, calc(100% - 32px)); }
+.gal-dlg-img { border-radius: 10px; }
+.gal-dlg-date { margin-top: 12px; font-size: 14px; color: #8a8f98; }
+.gal-dlg-desc { margin-top: 6px; font-size: 16px; line-height: 1.7; }
+@media (max-width: 1024px) { .gal-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .gallery { padding: 72px 16px 64px; }
+  .gal-list { gap: 14px; margin-top: 28px; }
+  .gal-info { padding: 12px 12px 14px; gap: 4px; }
+  .gal-title { font-size: 15px; }
+  .gal-desc { display: none; }
+}
