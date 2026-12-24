@@ -1342,3 +1342,16 @@ a.logo-tile--text:hover .logo-go { background: var(--orange); color: #fff; }
 .logo-tile--text small { line-height: 16px; }
 .logo-go { line-height: 16px; }
 @media (max-width: 640px) { .logo-grid .logo-tile img { height: 44px; } }
+
+/* 실습기관 지역별 보기 */
+.region-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0 16px; }
+.region-label { font-size: 13px; font-weight: 800; color: var(--ink-soft); margin-right: 4px; }
+.region-chip { display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.region-chip b { font-size: 12px; font-weight: 800; color: var(--orange-text); }
+.region-chip:hover { border-color: var(--ink); }
+.region-chip.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.region-chip.is-on b { color: var(--orange); }
+.logo-grid.is-filtered li:nth-child(n) { display: flex; }
+.logo-grid li.is-out { display: none !important; }
+@media (max-width: 640px) { .region-label { width: 100%; } .region-chip { height: 34px; padding: 0 12px; font-size: 13px; } }
+.practice-more[hidden] { display: none; }

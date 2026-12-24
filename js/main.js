@@ -247,6 +247,24 @@
     });
   });
 
+  // 8-1) 실습기관 지역별 보기 (서울·경기·인천·지방) — 각 칸의 data-region 으로 거름
+  document.querySelectorAll('.region-filter').forEach(function (bar) {
+    var grid = bar.nextElementSibling, more = grid.nextElementSibling;
+    var chips = bar.querySelectorAll('.region-chip');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var r = chip.getAttribute('data-region');
+        chips.forEach(function (c) { var on = c === chip; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on)); });
+        grid.classList.toggle('is-filtered', r !== 'all');
+        grid.querySelectorAll('li').forEach(function (li) {
+          li.classList.toggle('is-out', r !== 'all' && li.getAttribute('data-region') !== r);
+        });
+        if (more && more.classList.contains('practice-more')) more.hidden = r !== 'all';
+        playLogos(grid);
+      });
+    });
+  });
+
   // 9) 상담 신청서
   //    받을 곳이 정해지면 아래 FORM_ENDPOINT 에 주소를 넣으세요(예: Formspree 주소).
   //    비어 있으면 신청이 전송되지 않고 전화·카톡 안내만 보여요.
