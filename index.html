@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/img/logo.png">
   <!-- 글꼴: SUIT (무료 한글 글꼴) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
-  <link rel="stylesheet" href="css/style.css?v=2026122301">
+  <link rel="stylesheet" href="css/style.css?v=2026122401">
 </head>
 <body>
 
@@ -499,6 +499,7 @@
             <button class="exam-btn exam-btn--solid" type="button" data-dialog-open="examDialog">시험일정 바로보기</button>
             <a class="exam-btn exam-btn--line" href="https://www.kuksiwon.or.kr/ss/center/centerList.do?seq=8" target="_blank" rel="noopener">시험장소 바로가기</a>
             <button class="exam-btn exam-btn--warn" type="button" data-dialog-open="rulesDialog"><span aria-hidden="true">⚠</span> 시험 당일 유의사항</button>
+            <button class="exam-btn exam-btn--info" type="button" data-dialog-open="foreignDialog"><span aria-hidden="true">🌐</span> 외국 국적 응시자 제출 서류</button>
           </div>
         </div>
 
@@ -537,6 +538,17 @@
         </div>
         <div class="exam-dialog-body">
           <img src="assets/img/exam-schedule-2027.jpg" alt="간호조무사 국가시험 일정(2027년): 상반기 응시원서 접수 2027.1.11~1.28, 시험 3.12~3.20, 합격자 발표 3.24 10:00 / 하반기 접수 7.20~8.6, 시험 9.18~9.27, 합격자 발표 9.30 10:00. 시험장소별 접수 시작일 안내 포함" loading="lazy" width="1536" height="1024">
+        </div>
+      </dialog>
+      <dialog class="exam-dialog" id="foreignDialog" aria-labelledby="foreignDialogTitle">
+        <div class="exam-dialog-head">
+          <h3 id="foreignDialogTitle">외국 국적 응시자 · 범죄기록증명서 제출 서류</h3>
+          <button type="button" data-dialog-close aria-label="닫기">닫기</button>
+        </div>
+        <div class="exam-dialog-body foreign-body">
+          <p class="foreign-note">외국 국적자는 결격사유 확인을 위해 <strong>국가별 범죄기록증명서</strong>를 발급받아 <strong>아포스티유 또는 영사 확인</strong>을 받아 제출해야 합니다. 영어가 아닌 서류는 번역·공증이 필요해요. <small>(출처: 한국보건의료인국가시험원 안내, 제출 서류와 발급처는 바뀔 수 있어요)</small></p>
+          <img src="assets/img/foreign-docs-1.png" alt="국가별 범죄기록증명서 제출 서류 표 1: 네팔, 뉴질랜드, 대만, 독일, 러시아, 말레이시아, 몽골, 미국의 관련 서류명·내용·발급처" loading="lazy" width="651" height="491">
+          <img src="assets/img/foreign-docs-2.png" alt="국가별 범죄기록증명서 제출 서류 표 2: 벨기에, 브라질, 스위스, 아르헨티나, 오스트리아, 우즈베키스탄, 일본, 중국, 캐나다, 파라과이, 피지, 필리핀, 호주, 베트남. 문의: 한국보건의료인국가시험원 중국 학교 졸업자 02-2251-6358, 중국 외 아시아 02-2251-6367, 아시아 이외 02-2251-6363" loading="lazy" width="646" height="668">
         </div>
       </dialog>
       <dialog class="exam-dialog" id="rulesDialog" aria-labelledby="rulesDialogTitle">
@@ -1188,6 +1200,6 @@
     <img class="owl-bird" src="assets/img/owl-bird.png" alt="" width="240" height="240">
   </div>
 
-  <script src="js/main.js?v=2026122301"></script>
+  <script src="js/main.js?v=2026122401"></script>
 </body>
 </html>
